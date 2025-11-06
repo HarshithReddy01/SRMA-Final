@@ -1,0 +1,49 @@
+# Model checkpoints (too large for git)
+Chkpoints/
+*.pth
+*.pth.tar
+
+# Results folder (too many files, too large)
+SRMA-Mamba_results/
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Data files (if any)
+*.nii.gz
+*.nii
+data/
+
+# Accuracy results (optional - you can include if small)
+# accuracy_results.json
+
